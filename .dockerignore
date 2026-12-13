@@ -1,0 +1,9 @@
+*
+!apps/
+!apps/api/
+!apps/api/requirements.txt
+!apps/api/growthos/
+!apps/api/growthos/**
+!db/
+!db/**
+**/__pycache__
